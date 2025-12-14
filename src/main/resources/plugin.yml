@@ -1,0 +1,6 @@
+name: ExamplePlugin
+version: 1.0.0
+main: net.nanoaler.Main
+description: An example plugin
+author: NanoAler
+api-version: '1.21.10'
